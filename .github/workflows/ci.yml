@@ -11,3 +11,5 @@ jobs:
       - uses: actions/checkout@v6
       - name: Check README
         run: test -s README.md
+      - name: Check website page
+        run: test -s site/index.html
